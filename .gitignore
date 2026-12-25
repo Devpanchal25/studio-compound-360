@@ -1,0 +1,38 @@
+# Dependencies and build output
+node_modules/
+dist/
+.vite/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.dev.vars
+.dev.vars.*
+
+# Cloudflare / local tooling
+.wrangler/
+.cloudflare/
+
+# Local research, logs, and temporary files
+research/
+*.log
+*.err
+*.tmp
+*.blend1
+art/log.txt
+qa/v2/*.mp4
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/
+__pycache__/
+*.pyc
