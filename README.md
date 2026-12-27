@@ -12,11 +12,11 @@ npm run build
 npm run preview -- --host 127.0.0.1 --port 4173 --strictPort
 ```
 
-Open [the preview](http://127.0.0.1:4173/). For development, use `npm run dev`. This source-only snapshot omits the original image, font-mark and 3D runtime assets, so the portfolio will not render as intended until those files are restored under `public/`. The normal build does not require Blender or network access to Instagram.
+Open [the preview](http://127.0.0.1:4173/). For development, use `npm run dev`. The runtime images, logo and 3D assets are included in the public directory. The normal build does not require Blender or network access to Instagram.
 
 ## Verification
 
-The original QA scripts and capture files are not included in this source-only snapshot.
+The original QA scripts and capture files are not included in this repository.
 
 ## Cloudflare Pages
 
