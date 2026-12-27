@@ -467,18 +467,18 @@ header.over .outlineBtn:hover {
   display: block;
   border-radius: 9px;
   box-shadow: 0 5px 10px #46322320;
-  background: #d6cbea url(/img/teak.webp) center/cover;
+  background: #d6cbea url(/img/teak.webp?v=93ac606) center/cover;
 }
 .samples button:nth-child(2) span {
-  background-image: url(/img/stone.webp);
+  background-image: url(/img/stone.webp?v=93ac606);
 }
 .samples button:nth-child(3) span {
-  background-image: url(/img/wool.webp);
+  background-image: url(/img/wool.webp?v=93ac606);
   background-color: var(--sky);
   background-blend-mode: multiply;
 }
 .samples button:nth-child(4) span {
-  background-image: url(/img/stone.webp);
+  background-image: url(/img/stone.webp?v=93ac606);
   background-blend-mode: soft-light;
 }
 .samples button[aria-pressed='true'] span {

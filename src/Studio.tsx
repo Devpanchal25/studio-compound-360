@@ -124,7 +124,7 @@ export function Model({
       role="group"
       aria-label={label}
     >
-      {!ready && <img loading="lazy" src={'/3d/' + poster + '.webp'} alt={label} />}
+      {!ready && <img loading="lazy" src={'/3d/' + poster + '.webp?v=93ac606'} alt={label} />}
       {ready && rotate && <span className="modelHint">Drag to rotate</span>}
       {active && near && possible && (
         <Boundary

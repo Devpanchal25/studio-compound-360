@@ -21,7 +21,7 @@ type Props = {
   onReady: (v: boolean) => void
 }
 function Study({ name, motion, story, rotate, finish: sample, onReady }: Props) {
-  const { scene } = useGLTF('/3d/' + name + '.glb', false, true)
+  const { scene } = useGLTF('/3d/' + name + '.glb?v=93ac606', false, true)
   const [target, width, floor] = setup[name]
   const { camera, size, invalidate, gl, scene: world } = useThree()
   const model = useMemo(() => {
@@ -195,7 +195,7 @@ function Study({ name, motion, story, rotate, finish: sample, onReady }: Props) 
   )
   return (
     <>
-      <Environment files="/3d/studio.exr" environmentIntensity={0.38} />
+      <Environment files="/3d/studio.exr?v=93ac606" environmentIntensity={0.38} />
       <ambientLight intensity={0.36} />
       <directionalLight position={[4, 2, 4]} intensity={1.35} color="#ffe4c5" />
       <directionalLight

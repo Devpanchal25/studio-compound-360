@@ -79,12 +79,12 @@ export function Photo({
   const path = '/img/' + id + i
   return (
     <img
-      src={path + '.webp'}
+      src={path + '.webp?v=93ac606'}
       srcSet={
         path +
-        '-sm.webp 680w, ' +
+        '-sm.webp?v=93ac606 680w, ' +
         path +
-        '.webp ' +
+        '.webp?v=93ac606 ' +
         (['living', 'court', 'door', 'salon', 'interior'].includes(id)
           ? 1672
           : id === 'sattva'

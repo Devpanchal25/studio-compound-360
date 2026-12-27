@@ -76,7 +76,7 @@ function Page() {
     document.querySelector('[property="og:description"]')!.setAttribute('content', desc)
     document
       .querySelector('[property="og:image"]')!
-      .setAttribute('content', location.origin + '/img/' + (page?.image || 'theatre') + '0.webp')
+      .setAttribute('content', location.origin + '/img/' + (page?.image || 'theatre') + '0.webp?v=93ac606')
     const target = hash ? document.getElementById(hash.slice(1)) : null
     movePage(
       target

@@ -42,7 +42,7 @@ function Hero() {
             {id === 'salon' && (
               <source
                 media="(max-width: 700px) and (orientation: portrait)"
-                srcSet="/img/salon-mobile.webp"
+                srcSet="/img/salon-mobile.webp?v=93ac606"
               />
             )}
             <Photo id={id} alt={'Interior concept — ' + alt} priority sizes="max(100vw, 145svh)" />
@@ -178,7 +178,7 @@ export default function Home() {
           {services.map((s) => (
             <Link key={s.model} to={'/services#' + s.model}>
               <div className={'crop reveal ' + s.model}>
-                <img loading="lazy" src={'/3d/' + s.model + '.webp'} alt={s.name + ' concept'} />
+                <img loading="lazy" src={'/3d/' + s.model + '.webp?v=93ac606'} alt={s.name + ' concept'} />
               </div>
               <div>
                 <h3>
